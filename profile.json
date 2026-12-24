@@ -1,0 +1,26 @@
+{
+  "username": "Kunal0626",
+  "name": "Kunal Singh",
+  "accent": "#d7ff3c",
+  "roles": ["Cyber security student", "building security tools"],
+  "chips": ["@Kunal0626", "VIT Chennai, class of 2028"],
+  "headlines": [
+    "I build security tools to learn how things break.",
+    "Tested, measured and reproducible.",
+    "Python, Java, C++ and SQL."
+  ],
+  "about": "I'm a third-year B.Tech Cyber Security student at VIT Chennai, based in Bengaluru. I build security tools from first principles to understand how they work and where they fail. My repos cover tamper-evident logs, SQL injection blocking and attack-path analysis.",
+  "now": "building SandboxLite, a Linux sandbox in C.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "Kunal Singh", "url": "https://www.linkedin.com/in/kunal-singh-b7a807318/"},
+    {"kind": "website", "label": "Portfolio", "handle": "kunalportfolio-lime", "url": "https://kunalportfolio-lime.vercel.app"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "ChainLog", "description": "An audit log that shows when someone has changed an old record.", "language": "C++", "language_color": "#f34b7d"},
+    {"repo": "QueryShield", "description": "A proxy that blocks SQL injection before it reaches the app.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "ChokePoint", "description": "Finds the cheapest set of fixes that cuts off every attack route.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "ResNav", "description": "Matches disaster-relief stock to requests without double-booking.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "java", "cpp", "c", "mysql", "flask", "react", "docker", "linux", "git"]
+}
